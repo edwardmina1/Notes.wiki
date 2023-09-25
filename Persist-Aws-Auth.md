@@ -1,6 +1,8 @@
-main url[https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html#sso-configure-profile-token-auto-sso]
+Reference this main [url](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html#sso-configure-profile-token-auto-sso)]
+
 
 ### 1.) Install aws cli 
+Install [here](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
 ### 2.) Get aws key info 
 ```
