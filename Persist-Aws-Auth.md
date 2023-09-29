@@ -41,7 +41,9 @@ CLI profile name [Data.Engineer-825037687633]: my-dev-profile (call this whateve
 ### 5.) `aws s3 ls --profile my-dev-profile`
 
 ### 6.) take a look
+
 `open ~/.aws/config` 
 
 ### 7.) login 
+
 `aws sso login --profile my-dev-profile`
