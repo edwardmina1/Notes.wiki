@@ -38,7 +38,9 @@ CLI default output format [None]: json
 CLI profile name [Data.Engineer-825037687633]: my-dev-profile (call this whatever) 
 ```
 
-### 5.) `aws s3 ls --profile my-dev-profile`
+### 5.) Login into dev profile
+
+`aws s3 ls --profile my-dev-profile`
 
 ### 6.) take a look
 
